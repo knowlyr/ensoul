@@ -789,7 +789,7 @@ scripts/audit-permissions.sh  # Auto-run in CI; Feishu alert on failure
 ## Quick Start
 
 ```bash
-pip install ensoul[mcp]
+pip install "ensoul[mcp] @ git+https://github.com/knowlyr/ensoul.git"
 
 # 1. List all available employees
 ensoul list
@@ -869,7 +869,7 @@ Jiang Moyan:
 ensoul runs as an HTTP server, receiving external events and auto-triggering pipeline / employee execution:
 
 ```bash
-pip install ensoul[webhook]
+pip install "ensoul[webhook] @ git+https://github.com/knowlyr/ensoul.git"
 ensoul serve --port 8765 --token YOUR_SECRET
 ```
 
@@ -1009,7 +1009,7 @@ ensoul sync --clean            # Sync + clean orphaned directories
 Tongyi Wanxiang (DashScope) generates photorealistic professional headshots, 768×768 → 256×256 webp:
 
 ```bash
-pip install ensoul[avatar]
+pip install "ensoul @ git+https://github.com/knowlyr/ensoul.git" Pillow
 ensoul avatar security-auditor
 ```
 
@@ -1188,8 +1188,9 @@ graph LR
 ```bash
 git clone https://github.com/knowlyr/ensoul.git
 cd ensoul
-pip install -e ".[all]"
-uv run --extra dev --extra mcp pytest tests/ -q    # 2025 test cases
+pip install -e ".[dev]"
+python -m compileall -q src/ensoul
+python -c "import ensoul"
 ```
 
 ---

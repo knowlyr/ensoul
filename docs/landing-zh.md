@@ -13,7 +13,7 @@ AI Agent 正在变得越来越强大。单个 Agent 可以写代码、做推理�
 
 ## 核心论点 (Core Thesis)
 
-现有主流框架——LangChain、CrewAI、AutoGen、MetaGPT——共享一个隐含假设：
+现有主流多智能体框架共享一个隐含假设：
 
 $$\text{Agent} = \text{Model} + \text{Tools} + \text{Prompt}$$
 
@@ -823,7 +823,7 @@ ensoul 产出轨迹 → agentrecorder 标准格式 → knowlyr-gym PRM 评分 �
 ## 快速开始 (Quick Start)
 
 ```bash
-pip install ensoul[mcp]
+pip install "ensoul[mcp] @ git+https://github.com/knowlyr/ensoul.git"
 
 # 1. 查看所有可用员工
 ensoul list
@@ -903,7 +903,7 @@ AI 员工可以**并行委派**多位同事执行任务，或**组织多人会�
 ensoul 可作为 HTTP 服务器运行，接收外部事件并自动触发 pipeline / 员工执行：
 
 ```bash
-pip install ensoul[webhook]
+pip install "ensoul[webhook] @ git+https://github.com/knowlyr/ensoul.git"
 ensoul serve --port 8765 --token YOUR_SECRET
 ```
 
@@ -1035,7 +1035,7 @@ ensoul sync --clean            # 同步 + 清理孤立目录
 通义万相（DashScope）生成写实职业照头像，768×768 → 256×256 webp：
 
 ```bash
-pip install ensoul[avatar]
+pip install "ensoul @ git+https://github.com/knowlyr/ensoul.git" Pillow
 ensoul avatar security-auditor
 ```
 
@@ -1220,8 +1220,9 @@ graph LR
 ```bash
 git clone https://github.com/knowlyr/ensoul.git
 cd ensoul
-pip install -e ".[all]"
-uv run --extra dev --extra mcp pytest tests/ -q    # 2025 test cases
+pip install -e ".[dev]"
+python -m compileall -q src/ensoul
+python -c "import ensoul"
 ```
 
 ---
