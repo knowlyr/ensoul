@@ -10,7 +10,7 @@ readme = "README.md"
 license = "MIT"
 requires-python = ">=3.10"
 authors = [
-    { name = "Liu Kai", email = "mrliukai@gmail.com" }
+    { name = "Knowlyr" }
 ]
 keywords = [
     "ai-soul", "digital-employee", "mcp", "model-context-protocol",
@@ -49,9 +49,10 @@ dev = ["pytest", "pytest-asyncio", "ruff"]
 all = ["ensoul[mcp,execute,openai,pg,webhook,dev]"]
 
 [project.urls]
-Homepage = "https://github.com/liuxiaotong/ensoul"
-Repository = "https://github.com/liuxiaotong/ensoul"
-Issues = "https://github.com/liuxiaotong/ensoul/issues"
+Homepage = "https://knowlyr.com/opensource/ensoul.html"
+Documentation = "https://github.com/knowlyr/ensoul#readme"
+Repository = "https://github.com/knowlyr/ensoul"
+Issues = "https://github.com/knowlyr/ensoul/issues"
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/ensoul"]

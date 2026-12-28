@@ -942,7 +942,7 @@ ensoul serve --port 8765 --token YOUR_SECRET
 
 ### knowlyr-id — Identity & Runtime Federation
 
-Crew (the production platform built on ensoul) defines "who does what"; [knowlyr-id](https://github.com/liuxiaotong/knowlyr-id) manages identity, conversations, and runtime. Both collaborate but each can operate independently:
+Crew (the production platform built on ensoul) defines "who does what"; knowlyr-id manages identity, conversations, and runtime. Both collaborate but each can operate independently:
 
 ```
 ┌──────────────────────────────────────┐
@@ -1172,21 +1172,21 @@ graph LR
 | Layer | Project | Description | Repository |
 |:---|:---|:---|:---|
 | Discovery | **AI Dataset Radar** | Dataset competitive intelligence, trend analysis | [GitHub](https://github.com/liuxiaotong/ai-dataset-radar) |
-| Analysis | **DataRecipe** | Reverse analysis, schema extraction, cost estimation | [GitHub](https://github.com/liuxiaotong/data-recipe) |
-| Production | **DataSynth** / **DataLabel** | LLM batch synthesis / lightweight annotation | [GitHub](https://github.com/liuxiaotong/data-synth) · [GitHub](https://github.com/liuxiaotong/data-label) |
-| Quality | **DataCheck** | Rule validation, dedup detection, distribution analysis | [GitHub](https://github.com/liuxiaotong/data-check) |
-| Audit | **ModelAudit** | Distillation detection, model fingerprinting | [GitHub](https://github.com/liuxiaotong/model-audit) |
-| Identity | **knowlyr-id** | Identity system + AI employee runtime | [GitHub](https://github.com/liuxiaotong/knowlyr-id) |
-| Ledger | **knowlyr-ledger** | Unified ledger, double-entry bookkeeping, row-lock safety, idempotent transactions | [GitHub](https://github.com/liuxiaotong/knowlyr-ledger) |
+| Analysis | **DataRecipe** | Reverse analysis, schema extraction, cost estimation | [GitHub](https://github.com/knowlyr/data-recipe) |
+| Production | **DataSynth** / **DataLabel** | LLM batch synthesis / lightweight annotation | [GitHub](https://github.com/knowlyr/data-synth) · [GitHub](https://github.com/knowlyr/data-label) |
+| Quality | **DataCheck** | Rule validation, dedup detection, distribution analysis | [GitHub](https://github.com/knowlyr/data-check) |
+| Audit | **ModelAudit** | Distillation detection, model fingerprinting | [GitHub](https://github.com/knowlyr/model-audit) |
+| Identity | **knowlyr-id** | Identity system + AI employee runtime | — |
+| Ledger | **knowlyr-ledger** | Unified ledger, double-entry bookkeeping, row-lock safety, idempotent transactions | — |
 | Deliberation | **ensoul** | Structured dialectical deliberation, persistent memory, MCP-native | This project |
-| Agent Training | **knowlyr-gym** | Gymnasium-style RL framework, process reward models, SFT/DPO/GRPO | [GitHub](https://github.com/liuxiaotong/knowlyr-gym) |
+| Agent Training | **knowlyr-gym** | Gymnasium-style RL framework, process reward models, SFT/DPO/GRPO | [GitHub](https://github.com/knowlyr/knowlyr-gym) |
 
 ---
 
 ## Development
 
 ```bash
-git clone https://github.com/liuxiaotong/ensoul.git
+git clone https://github.com/knowlyr/ensoul.git
 cd ensoul
 pip install -e ".[all]"
 uv run --extra dev --extra mcp pytest tests/ -q    # 2025 test cases
@@ -1218,7 +1218,7 @@ ensoul is the engine; **Crew** is the fleet.
 | **Deliberation** | 9 structured modes | + trained policies from real interactions |
 | **Deployment** | Self-hosted | Managed infrastructure |
 | **Support** | Community (GitHub Issues) | Official support |
-| **Source** | [github.com/liuxiaotong/ensoul](https://github.com/liuxiaotong/ensoul) | Private repository |
+| **Source** | Public repository ([github.com/knowlyr/ensoul](https://github.com/knowlyr/ensoul)) | Managed service (not public) |
 
 > **Why open source the core?** We believe the fundamental problem of AI employee identity and memory should be solved openly. Proprietary frameworks create vendor lock-in for something as personal as an AI's soul. ensoul gives you full ownership; Crew gives you a running start.
 
@@ -1239,4 +1239,12 @@ ensoul is the engine; **Crew** is the fleet.
 - **Defense in Depth** — Schneier, B., 2000. *Secrets and Lies: Digital Security in a Networked World*. Wiley — Source of multi-layer defense principles
 - **Infrastructure as Code** — Morris, K., 2016. *Infrastructure as Code*. O'Reilly — Paradigmatic source for declarative specifications
 - **Gymnasium** — Towers et al., 2024. *Gymnasium: A Standard Interface for RL Environments.* [arXiv:2407.17032](https://arxiv.org/abs/2407.17032)
+
+---
+
+<div align="center">
+<p><a href="https://knowlyr.com/en/opensource/ensoul.html">Project Page</a> · <a href="https://github.com/knowlyr/ensoul">GitHub</a></p>
+<sub>ensoul — Structured dialectical deliberation engine for AI workforces</sub><br/>
+<sub>Built by <a href="https://github.com/knowlyr">Knowlyr（集识光年）</a> · <a href="https://knowlyr.com">knowlyr.com</a> · <a href="https://knowlyrlab.com">Seven Eighths Lab</a></sub>
+</div>
 

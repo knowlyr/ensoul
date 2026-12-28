@@ -15,22 +15,20 @@
 
 <p><strong>Effective Agent = Identity + Experience + Deliberation. 40 MCP tools · 16 memory modules · 9 deliberation modes · 7 LLM providers.</strong></p>
 
-[![PyPI](https://img.shields.io/pypi/v/ensoul?color=blue)](https://pypi.org/project/ensoul/)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
-[![Tests](https://github.com/liuxiaotong/ensoul/actions/workflows/test.yml/badge.svg)](https://github.com/liuxiaotong/ensoul/actions/workflows/test.yml)
 <br/>
 [![Tests](https://img.shields.io/badge/tests-2025_passed-brightgreen.svg)](#development)
 [![MCP Tools](https://img.shields.io/badge/MCP_Tools-40-purple.svg)](#mcp-primitive-mapping)
 [![Providers](https://img.shields.io/badge/LLM_Providers-7-orange.svg)](#pipeline-orchestration)
 [![Modes](https://img.shields.io/badge/Deliberation_Modes-9-red.svg)](#structured-dialectical-deliberation)
 
-[The Agent Paradox](#the-agent-paradox) · [Core Thesis](#core-thesis) · [Formal Framework](#formal-framework) · [Architecture](#architecture) · [Against Stateless Identity](#against-stateless-identity) · [Against Amnesia](#against-amnesia) · [Against Groupthink](#against-groupthink) · [Infrastructure](#infrastructure-that-makes-it-real) · [Quick Start](#quick-start) · [References](#references)
+[Project Page](https://knowlyr.com/en/opensource/ensoul.html) · [The Agent Paradox](#the-agent-paradox) · [Core Thesis](#core-thesis) · [Formal Framework](#formal-framework) · [Architecture](#architecture) · [Against Stateless Identity](#against-stateless-identity) · [Against Amnesia](#against-amnesia) · [Against Groupthink](#against-groupthink) · [Infrastructure](#infrastructure-that-makes-it-real) · [Quick Start](#quick-start) · [References](#references)
 
 </div>
 
 > **ensoul** is the open-source framework for building AI employees with persistent identity, experience, and deliberation.
-> It powers [Crew](https://github.com/liuxiaotong/knowlyr-crew), a production platform running 33+ specialized AI employees at [Knowlyr](https://knowlyr.com).
+> It powers Crew, a production platform running 33+ specialized AI employees at [Knowlyr](https://knowlyr.com).
 
 ---
 
@@ -977,7 +975,7 @@ ensoul serve --port 8765 --token YOUR_SECRET
 
 ### knowlyr-id — Identity & Runtime Federation
 
-Crew (the production platform built on ensoul) defines "who does what"; [knowlyr-id](https://github.com/liuxiaotong/knowlyr-id) manages identity, conversations, and runtime. Both collaborate but each can operate independently:
+Crew (the production platform built on ensoul) defines "who does what"; knowlyr-id manages identity, conversations, and runtime. Both collaborate but each can operate independently:
 
 ```
 ┌──────────────────────────────────────┐
@@ -1207,21 +1205,21 @@ graph LR
 | Layer | Project | Description | Repository |
 |:---|:---|:---|:---|
 | Discovery | **AI Dataset Radar** | Dataset competitive intelligence, trend analysis | [GitHub](https://github.com/liuxiaotong/ai-dataset-radar) |
-| Analysis | **DataRecipe** | Reverse analysis, schema extraction, cost estimation | [GitHub](https://github.com/liuxiaotong/data-recipe) |
-| Production | **DataSynth** / **DataLabel** | LLM batch synthesis / lightweight annotation | [GitHub](https://github.com/liuxiaotong/data-synth) · [GitHub](https://github.com/liuxiaotong/data-label) |
-| Quality | **DataCheck** | Rule validation, dedup detection, distribution analysis | [GitHub](https://github.com/liuxiaotong/data-check) |
-| Audit | **ModelAudit** | Distillation detection, model fingerprinting | [GitHub](https://github.com/liuxiaotong/model-audit) |
-| Identity | **knowlyr-id** | Identity system + AI employee runtime | [GitHub](https://github.com/liuxiaotong/knowlyr-id) |
-| Ledger | **knowlyr-ledger** | Unified ledger, double-entry bookkeeping, row-lock safety, idempotent transactions | [GitHub](https://github.com/liuxiaotong/knowlyr-ledger) |
+| Analysis | **DataRecipe** | Reverse analysis, schema extraction, cost estimation | [GitHub](https://github.com/knowlyr/data-recipe) |
+| Production | **DataSynth** / **DataLabel** | LLM batch synthesis / lightweight annotation | [GitHub](https://github.com/knowlyr/data-synth) · [GitHub](https://github.com/knowlyr/data-label) |
+| Quality | **DataCheck** | Rule validation, dedup detection, distribution analysis | [GitHub](https://github.com/knowlyr/data-check) |
+| Audit | **ModelAudit** | Distillation detection, model fingerprinting | [GitHub](https://github.com/knowlyr/model-audit) |
+| Identity | **knowlyr-id** | Identity system + AI employee runtime | — |
+| Ledger | **knowlyr-ledger** | Unified ledger, double-entry bookkeeping, row-lock safety, idempotent transactions | — |
 | Deliberation | **ensoul** | Structured dialectical deliberation, persistent memory, MCP-native | This project |
-| Agent Training | **knowlyr-gym** | Gymnasium-style RL framework, process reward models, SFT/DPO/GRPO | [GitHub](https://github.com/liuxiaotong/knowlyr-gym) |
+| Agent Training | **knowlyr-gym** | Gymnasium-style RL framework, process reward models, SFT/DPO/GRPO | [GitHub](https://github.com/knowlyr/knowlyr-gym) |
 
 ---
 
 ## Development
 
 ```bash
-git clone https://github.com/liuxiaotong/ensoul.git
+git clone https://github.com/knowlyr/ensoul.git
 cd ensoul
 pip install -e ".[all]"
 uv run --extra dev --extra mcp pytest tests/ -q    # 2025 test cases
@@ -1253,7 +1251,7 @@ ensoul is the engine; **Crew** is the fleet.
 | **Deliberation** | 9 structured modes | + trained policies from real interactions |
 | **Deployment** | Self-hosted | Managed infrastructure |
 | **Support** | Community (GitHub Issues) | Official support |
-| **Source** | [github.com/liuxiaotong/ensoul](https://github.com/liuxiaotong/ensoul) | Private repository |
+| **Source** | Public repository ([github.com/knowlyr/ensoul](https://github.com/knowlyr/ensoul)) | Managed service (not public) |
 
 > **Why open source the core?** We believe the fundamental problem of AI employee identity and memory should be solved openly. Proprietary frameworks create vendor lock-in for something as personal as an AI's soul. ensoul gives you full ownership; Crew gives you a running start.
 
@@ -1284,5 +1282,6 @@ ensoul is the engine; **Crew** is the fleet.
 ---
 
 <div align="center">
-<sub><a href="https://github.com/liuxiaotong">knowlyr</a> — Structured dialectical deliberation engine for AI workforces</sub>
+<sub><a href="https://knowlyr.com/en/opensource/ensoul.html">ensoul</a> — Structured dialectical deliberation engine for AI workforces</sub><br/>
+<sub>Built by <a href="https://github.com/knowlyr">Knowlyr（集识光年）</a> · <a href="https://knowlyr.com">knowlyr.com</a> · <a href="https://knowlyrlab.com">Seven Eighths Lab</a></sub>
 </div>

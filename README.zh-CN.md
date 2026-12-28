@@ -16,22 +16,20 @@
 <p><strong>有效 Agent = 身份 + 经验 + 协商。40 MCP 工具 · 16 记忆模块 · 9 协商模式 · 7 LLM 供应商</strong><br/>
 <em>Effective Agent = Identity + Experience + Deliberation</em></p>
 
-[![PyPI](https://img.shields.io/pypi/v/ensoul?color=blue)](https://pypi.org/project/ensoul/)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
-[![Tests](https://github.com/liuxiaotong/ensoul/actions/workflows/test.yml/badge.svg)](https://github.com/liuxiaotong/ensoul/actions/workflows/test.yml)
 <br/>
 [![Tests](https://img.shields.io/badge/tests-2025_passed-brightgreen.svg)](#开发-development)
 [![MCP Tools](https://img.shields.io/badge/MCP_Tools-40-purple.svg)](#mcp-原语映射-mcp-primitive-mapping)
 [![Providers](https://img.shields.io/badge/LLM_Providers-7-orange.svg)](#成本感知编排-cost-aware-orchestration)
 [![Modes](https://img.shields.io/badge/Deliberation_Modes-9-red.svg)](#结构化辩证协商-structured-dialectical-deliberation)
 
-[Agent 悖论](#the-agent-paradox-agent-悖论) · [核心论点](#核心论点-core-thesis) · [形式化框架](#形式化框架-formal-framework) · [架构](#架构-architecture) · [反对无状态身份](#against-stateless-identity--反对无状态身份) · [反对失忆](#against-amnesia--反对失忆) · [反对群体偏见](#against-groupthink--反对群体偏见) · [基础设施](#让一切成为现实的基础设施-infrastructure-that-makes-it-real) · [快速开始](#快速开始-quick-start) · [生产服务器](#生产服务器-production-server) · [CLI 参考](#cli-参考-cli-reference) · [生态系统](#生态系统-ecosystem) · [参考文献](#参考文献-references)
+[官网介绍](https://knowlyr.com/opensource/ensoul.html) · [Agent 悖论](#the-agent-paradox-agent-悖论) · [核心论点](#核心论点-core-thesis) · [形式化框架](#形式化框架-formal-framework) · [架构](#架构-architecture) · [反对无状态身份](#against-stateless-identity--反对无状态身份) · [反对失忆](#against-amnesia--反对失忆) · [反对群体偏见](#against-groupthink--反对群体偏见) · [基础设施](#让一切成为现实的基础设施-infrastructure-that-makes-it-real) · [快速开始](#快速开始-quick-start) · [生产服务器](#生产服务器-production-server) · [CLI 参考](#cli-参考-cli-reference) · [生态系统](#生态系统-ecosystem) · [参考文献](#参考文献-references)
 
 </div>
 
 > **ensoul** 是构建具有持久身份、经验与协商能力的 AI 员工的开源框架。
-> 它驱动着 [Crew](https://github.com/liuxiaotong/knowlyr-crew)——一个在 [集识光年](https://knowlyr.com) 运行 33+ 专业 AI 员工的生产平台。
+> 它驱动着 Crew——一个在 [集识光年](https://knowlyr.com) 运行 33+ 专业 AI 员工的生产平台。
 
 ---
 
@@ -1012,7 +1010,7 @@ ensoul serve --port 8765 --token YOUR_SECRET
 
 ### knowlyr-id — 身份与运行时联邦 (Identity & Runtime Federation)
 
-Crew（基于 ensoul 构建的生产平台）定义"谁做什么"，[knowlyr-id](https://github.com/liuxiaotong/knowlyr-id) 管理身份、对话和运行时。两者协作但各自可独立使用：
+Crew（基于 ensoul 构建的生产平台）定义"谁做什么"，knowlyr-id 管理身份、对话和运行时。两者协作但各自可独立使用：
 
 ```
 ┌──────────────────────────────────────┐
@@ -1240,21 +1238,21 @@ graph LR
 | 层 | 项目 | 描述 | 仓库 |
 |:---|:---|:---|:---|
 | 发现 | **AI Dataset Radar** | 数据集竞争情报、趋势分析 | [GitHub](https://github.com/liuxiaotong/ai-dataset-radar) |
-| 分析 | **DataRecipe** | 逆向分析、Schema 提取、成本估算 | [GitHub](https://github.com/liuxiaotong/data-recipe) |
-| 生产 | **DataSynth** / **DataLabel** | LLM 批量合成 / 轻量标注 | [GitHub](https://github.com/liuxiaotong/data-synth) · [GitHub](https://github.com/liuxiaotong/data-label) |
-| 质量 | **DataCheck** | 规则验证、重复检测、分布分析 | [GitHub](https://github.com/liuxiaotong/data-check) |
-| 审计 | **ModelAudit** | 蒸馏检测、模型指纹 | [GitHub](https://github.com/liuxiaotong/model-audit) |
-| 身份 | **knowlyr-id** | 身份系统 + AI 员工运行时 | [GitHub](https://github.com/liuxiaotong/knowlyr-id) |
-| 账本 | **knowlyr-ledger** | 统一账本 · 复式记账 · 行锁安全 · 幂等交易 | [GitHub](https://github.com/liuxiaotong/knowlyr-ledger) |
+| 分析 | **DataRecipe** | 逆向分析、Schema 提取、成本估算 | [GitHub](https://github.com/knowlyr/data-recipe) |
+| 生产 | **DataSynth** / **DataLabel** | LLM 批量合成 / 轻量标注 | [GitHub](https://github.com/knowlyr/data-synth) · [GitHub](https://github.com/knowlyr/data-label) |
+| 质量 | **DataCheck** | 规则验证、重复检测、分布分析 | [GitHub](https://github.com/knowlyr/data-check) |
+| 审计 | **ModelAudit** | 蒸馏检测、模型指纹 | [GitHub](https://github.com/knowlyr/model-audit) |
+| 身份 | **knowlyr-id** | 身份系统 + AI 员工运行时 | — |
+| 账本 | **knowlyr-ledger** | 统一账本 · 复式记账 · 行锁安全 · 幂等交易 | — |
 | 协商 | **ensoul** | 结构化辩证协商 · 持久记忆积累 · MCP 原生 | 当前项目 |
-| Agent 训练 | **knowlyr-gym** | Gymnasium 风格 RL 框架 · 过程奖励模型 · SFT/DPO/GRPO | [GitHub](https://github.com/liuxiaotong/knowlyr-gym) |
+| Agent 训练 | **knowlyr-gym** | Gymnasium 风格 RL 框架 · 过程奖励模型 · SFT/DPO/GRPO | [GitHub](https://github.com/knowlyr/knowlyr-gym) |
 
 ---
 
 ## 开发 (Development)
 
 ```bash
-git clone https://github.com/liuxiaotong/ensoul.git
+git clone https://github.com/knowlyr/ensoul.git
 cd ensoul
 pip install -e ".[all]"
 uv run --extra dev --extra mcp pytest tests/ -q    # 2025 test cases
@@ -1286,7 +1284,7 @@ ensoul 是引擎，**Crew** 是舰队。
 | **协商** | 9 种结构化模式 | + 来自真实交互的训练策略 |
 | **部署** | 自托管 | 托管基础设施 |
 | **支持** | 社区（GitHub Issues） | 官方支持 |
-| **源码** | [github.com/liuxiaotong/ensoul](https://github.com/liuxiaotong/ensoul) | 私有仓库 |
+| **源码** | 公开仓库（[github.com/knowlyr/ensoul](https://github.com/knowlyr/ensoul)） | 内部维护（非公开） |
 
 > **为什么开源核心？** 我们相信 AI 员工的身份与记忆这个根本问题应该被公开解决。私有框架会对"AI 的灵魂"这样私密的东西造成供应商锁定。ensoul 给你完全的所有权，Crew 给你一个起跑的优势。
 
@@ -1317,5 +1315,6 @@ ensoul 是引擎，**Crew** 是舰队。
 ---
 
 <div align="center">
-<sub><a href="https://github.com/liuxiaotong">knowlyr</a> — 为数字文明的组织层写操作系统</sub>
+<sub><a href="https://knowlyr.com/opensource/ensoul.html">ensoul</a> — 为数字文明的组织层写操作系统</sub><br/>
+<sub>Built by <a href="https://github.com/knowlyr">Knowlyr（集识光年）</a> · <a href="https://knowlyr.com">knowlyr.com</a> · <a href="https://knowlyrlab.com">Seven Eighths Lab</a></sub>
 </div>
