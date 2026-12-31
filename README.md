@@ -11,7 +11,7 @@
 
 <h1>ensoul</h1>
 
-<h3>Identity, Memory &amp; Deliberation Framework for AI Employees</h3>
+<h3>Identity, Memory &amp; Deliberation Framework for AI Agent Collaboration</h3>
 
 <p><strong>Effective Agent = Identity + Experience + Deliberation</strong><br/>
 <em>Declarative employee specs · 16-module memory ecosystem · 9 deliberation modes · 40 MCP tools · 7 LLM providers</em></p>
@@ -30,7 +30,7 @@
 
 ---
 
-**ensoul** is an open-source Python framework for building AI employees with persistent identity (`soul.md`), structured memory, and dialectical deliberation. It powers Crew, a production platform running 33+ specialized AI employees at [Knowlyr](https://knowlyr.com).
+**ensoul** is an open-source Python framework for building collaborating AI agents with persistent identity (`soul.md`), structured memory, and dialectical deliberation. It powers Crew, a production platform running 33+ specialized internal agents at [Knowlyr](https://knowlyr.com).
 
 ## Installation
 
@@ -85,7 +85,7 @@ print(emp.name, "|", mem.category, "|", mem.content)
 
 ### Declarative Employee Spec
 
-Define an AI employee as a version-controlled directory (`employee.yaml` + `prompt.md` + `soul.md`):
+Define an AI agent as a version-controlled directory (`employee.yaml` + `prompt.md` + `soul.md`):
 
 ```text
 security-auditor/
@@ -165,7 +165,7 @@ ensoul is the engine; **Crew** is the fleet.
 | | **ensoul** (Open Source) | **Crew** (Production) |
 |:---|:---|:---|
 | **License** | MIT | Proprietary |
-| **AI Employees** | Build your own | 33+ pre-configured, battle-tested |
+| **AI Agents** | Build your own | 33+ pre-configured, battle-tested |
 | **Memory** | Framework + APIs | 16 production modules, 50K+ memories |
 | **Deliberation** | 9 structured modes | + trained policies from real interactions |
 | **Deployment** | Self-hosted | Managed infrastructure |
@@ -193,7 +193,7 @@ graph LR
     Ensoul -.->|Trajectories + rewards| Agent
     Agent -.->|Optimized policies| Ensoul
     Ledger["Ledger<br/>Accounting"]
-    Ensoul -.->|AI employee accounts| Ledger
+    Ensoul -.->|AI agent accounts| Ledger
     Ledger -.->|Token settlement| Ensoul
 
     style Ensoul fill:#0969da,color:#fff,stroke:#0969da
@@ -212,12 +212,12 @@ graph LR
 
 | Layer | Project | Description | Repository |
 |:---|:---|:---|:---|
-| Discovery | **AI Dataset Radar** | Dataset competitive intelligence, trend analysis | [GitHub](https://github.com/knowlyr/ai-dataset-radar) |
-| Analysis | **DataRecipe** | Reverse analysis, schema extraction, cost estimation | [GitHub](https://github.com/knowlyr/data-recipe) |
+| Discovery | **AI Dataset Radar** | Dataset tracking, trend analysis | [GitHub](https://github.com/knowlyr/ai-dataset-radar) |
+| Analysis | **DataRecipe** | Schema & rubric analysis, cost estimation | [GitHub](https://github.com/knowlyr/data-recipe) |
 | Production | **DataSynth** / **DataLabel** | LLM batch synthesis / lightweight annotation | [GitHub](https://github.com/knowlyr/data-synth) · [GitHub](https://github.com/knowlyr/data-label) |
 | Quality | **DataCheck** | Rule validation, dedup detection, distribution analysis | [GitHub](https://github.com/knowlyr/data-check) |
 | Audit | **ModelAudit** | Distillation detection, model fingerprinting | [GitHub](https://github.com/knowlyr/model-audit) |
-| Identity | **knowlyr-id** | Identity system + AI employee runtime | — |
+| Identity | **knowlyr-id** | Identity & governance layer | — |
 | Ledger | **knowlyr-ledger** | Unified ledger, double-entry bookkeeping, idempotent transactions | — |
 | Deliberation | **ensoul** | Structured dialectical deliberation, persistent memory, MCP-native | This project |
 | Agent Training | **knowlyr-gym** | Gymnasium-style RL framework, process reward models, SFT/DPO/GRPO | [GitHub](https://github.com/knowlyr/knowlyr-gym) |
@@ -243,6 +243,6 @@ CI runs on GitHub Actions (Python 3.10, 3.12, 3.13) to verify installation, byte
 ---
 
 <div align="center">
-<sub><a href="https://knowlyr.com/en/opensource/ensoul.html">ensoul</a> — Structured dialectical deliberation engine for AI workforces</sub><br/>
+<sub><a href="https://knowlyr.com/en/opensource/ensoul.html">ensoul</a> — Structured dialectical deliberation engine for collaborating AI agents</sub><br/>
 <sub>Built by <a href="https://github.com/knowlyr">Knowlyr（集识光年）</a> · <a href="https://knowlyr.com">knowlyr.com</a> · <a href="https://knowlyrlab.com">Seven Eighths Lab</a></sub>
 </div>

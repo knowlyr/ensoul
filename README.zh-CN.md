@@ -11,7 +11,7 @@
 
 <h1>ensoul</h1>
 
-<h3>面向 AI 员工的身份、记忆与协商框架</h3>
+<h3>面向协作 AI 智能体的身份、记忆与协商框架</h3>
 
 <p><strong>有效 Agent = 身份 + 经验 + 协商</strong><br/>
 <em>声明式员工规范 · 16 模块记忆生态 · 9 种协商模式 · 40 MCP 工具 · 7 LLM 供应商</em></p>
@@ -30,7 +30,7 @@
 
 ---
 
-**ensoul** 是构建具有持久身份（`soul.md`）、结构化记忆与辩证协商能力的 AI 员工开源框架，驱动着 [集识光年（Knowlyr）](https://knowlyr.com) 运行 33+ 专业 AI 员工的 Crew 生产平台。
+**ensoul** 是构建具有持久身份（`soul.md`）、结构化记忆与辩证协商能力的协作 AI 智能体开源框架，驱动着 [集识光年（Knowlyr）](https://knowlyr.com) 运行 33+ 专业内部智能体的 Crew 生产平台。
 
 ## 安装
 
@@ -85,7 +85,7 @@ print(emp.name, "|", mem.category, "|", mem.content)
 
 ### 声明式员工规范
 
-每位 AI 员工可以用版本化的目录定义（`employee.yaml` + `prompt.md` + `soul.md`）：
+每位 AI 智能体可以用版本化的目录定义（`employee.yaml` + `prompt.md` + `soul.md`）：
 
 ```text
 security-auditor/
@@ -165,7 +165,7 @@ ensoul 是引擎，**Crew** 是舰队。
 | | **ensoul**（开源版） | **Crew**（生产版） |
 |:---|:---|:---|
 | **许可证** | MIT | 私有 |
-| **AI 员工** | 自行构建 | 33+ 预配置、经过实战检验 |
+| **AI 智能体** | 自行构建 | 33+ 预配置、经过实战检验 |
 | **记忆系统** | 框架 + API | 16 个生产模块，50K+ 条记忆 |
 | **协商** | 9 种结构化模式 | + 来自真实交互的训练策略 |
 | **部署** | 自托管 | 托管基础设施 |
@@ -193,7 +193,7 @@ graph LR
     Ensoul -.->|轨迹 + 奖励| Agent
     Agent -.->|优化策略| Ensoul
     Ledger["Ledger<br/>Accounting"]
-    Ensoul -.->|AI 员工账户| Ledger
+    Ensoul -.->|AI 智能体账户| Ledger
     Ledger -.->|光粒结算| Ensoul
 
     style Ensoul fill:#0969da,color:#fff,stroke:#0969da
@@ -212,12 +212,12 @@ graph LR
 
 | 层 | 项目 | 描述 | 仓库 |
 |:---|:---|:---|:---|
-| 发现 | **AI Dataset Radar** | 数据集竞争情报、趋势分析 | [GitHub](https://github.com/knowlyr/ai-dataset-radar) |
-| 分析 | **DataRecipe** | 逆向分析、Schema 提取、成本估算 | [GitHub](https://github.com/knowlyr/data-recipe) |
+| 发现 | **AI Dataset Radar** | 数据集动态追踪、趋势分析 | [GitHub](https://github.com/knowlyr/ai-dataset-radar) |
+| 分析 | **DataRecipe** | Schema 与 Rubric 解析、成本估算 | [GitHub](https://github.com/knowlyr/data-recipe) |
 | 生产 | **DataSynth** / **DataLabel** | LLM 批量合成 / 轻量标注 | [GitHub](https://github.com/knowlyr/data-synth) · [GitHub](https://github.com/knowlyr/data-label) |
 | 质量 | **DataCheck** | 规则验证、重复检测、分布分析 | [GitHub](https://github.com/knowlyr/data-check) |
 | 审计 | **ModelAudit** | 蒸馏检测、模型指纹 | [GitHub](https://github.com/knowlyr/model-audit) |
-| 身份 | **knowlyr-id** | 身份系统 + AI 员工运行时 | — |
+| 身份 | **knowlyr-id** | 身份与治理层 | — |
 | 账本 | **knowlyr-ledger** | 统一账本 · 复式记账 · 行锁安全 · 幂等交易 | — |
 | 协商 | **ensoul** | 结构化辩证协商 · 持久记忆积累 · MCP 原生 | 当前项目 |
 | Agent 训练 | **knowlyr-gym** | Gymnasium 风格 RL 框架 · 过程奖励模型 · SFT/DPO/GRPO | [GitHub](https://github.com/knowlyr/knowlyr-gym) |
@@ -243,6 +243,6 @@ CI 通过 GitHub Actions（Python 3.10、3.12、3.13）自动验证安装、源�
 ---
 
 <div align="center">
-<sub><a href="https://knowlyr.com/opensource/ensoul.html">ensoul</a> — 面向 AI 员工的身份、记忆与协商框架</sub><br/>
+<sub><a href="https://knowlyr.com/opensource/ensoul.html">ensoul</a> — 面向协作 AI 智能体的身份、记忆与协商框架</sub><br/>
 <sub>Built by <a href="https://github.com/knowlyr">Knowlyr（集识光年）</a> · <a href="https://knowlyr.com">knowlyr.com</a> · <a href="https://knowlyrlab.com">Seven Eighths Lab</a></sub>
 </div>
